@@ -28,12 +28,15 @@ matematicas-aplicadas/
     │   ├── T1_MAT2121_FB.ipynb             # Taller 1 (Fila B): Modelado de lluvias torrenciales
     │   ├── T2_MAT2121_FA.ipynb             # Taller 2 (Fila A): Batalla de cifrado (lineal vs polinomial)
     │   └── T3_MAT2121_FB.ipynb             # Taller 3 (Fila B): El enigma de la Flor Matakiterani
-    └── Evaluaciones/                       # Ensayos de pruebas, cuestionarios y scripts
-        ├── Cuestionario_EA1.ipynb          # Cuestionario: Evaluación Auténtica 1
-        ├── Ensayo_Prueba_1_MAT2121.ipynb     # Ensayo y preparación para Prueba 1
-        └── scripts/
-            ├── Pregunta_12.py              # Script: Comparación de costos en sitios web
-            └── Solucion_Prueba.py          # Script: Resolución numérica y gráfica con fsolve
+    ├── Evaluaciones/                       # Ensayos de pruebas, cuestionarios y scripts
+    │   ├── Cuestionario_EA1.ipynb          # Cuestionario: Evaluación Auténtica 1
+    │   ├── Ensayo_Prueba_1_MAT2121.ipynb     # Ensayo y preparación para Prueba 1
+    │   └── scripts/
+    │       ├── Pregunta_12.py              # Script: Comparación de costos en sitios web
+    │       └── Solucion_Prueba.py          # Script: Resolución numérica y gráfica con fsolve
+    └── Examen/                             # Material de reforzamiento y práctica para el examen
+        ├── Reforzamiento.ipynb             # Cuaderno de reforzamiento integral (preguntas tipo examen)
+        └── prueba.py                       # Script: Ejercicios de funciones, sucesiones y matrices
 ```
 
 ---
@@ -62,6 +65,10 @@ matematicas-aplicadas/
 - **[scripts/](Actividades/Evaluaciones/scripts/)**:
   - `Pregunta_12.py`: Análisis de punto de equilibrio y conveniencia de costos con Matplotlib.
   - `Solucion_Prueba.py`: Resolución de intersecciones y ecuaciones con `scipy.optimize.fsolve`.
+
+### 4. Examen (`Actividades/Examen/`)
+- **[Reforzamiento.ipynb](Actividades/Examen/Reforzamiento.ipynb)**: Cuaderno de reforzamiento integral con preguntas contextualizadas tipo examen.
+- **[prueba.py](Actividades/Examen/prueba.py)**: Script con resolución numérica de funciones, exponenciales, sucesiones y matrices (`numpy` / `fsolve`).
 
 ---
 
